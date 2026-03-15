@@ -1,0 +1,228 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "F:\\projects_manage\\1111\\telegrambot6-main\\telegrambot6-main\\contracts\\BinaryMarketManager.sol": {
+      "lastModificationDate": 1773001715658,
+      "contentHash": "ce03a52c27c7585da537c5f83a9c5a6d",
+      "sourceName": "contracts/BinaryMarketManager.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./LiquidityPool.sol",
+        "./OutcomeToken.sol",
+        "./LMSRMath.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "BinaryMarketManager"
+      ]
+    },
+    "F:\\projects_manage\\1111\\telegrambot6-main\\telegrambot6-main\\contracts\\LiquidityPool.sol": {
+      "lastModificationDate": 1772821243552,
+      "contentHash": "e1dae31923ef6489404f2ddb1518f922",
+      "sourceName": "contracts/LiquidityPool.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "IERC20",
+        "LiquidityPool"
+      ]
+    },
+    "F:\\projects_manage\\1111\\telegrambot6-main\\telegrambot6-main\\contracts\\OutcomeToken.sol": {
+      "lastModificationDate": 1772820684407,
+      "contentHash": "9b19a43261e649b3610087aeee076ce0",
+      "sourceName": "contracts/OutcomeToken.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "OutcomeToken"
+      ]
+    },
+    "F:\\projects_manage\\1111\\telegrambot6-main\\telegrambot6-main\\contracts\\MockERC20.sol": {
+      "lastModificationDate": 1772821325573,
+      "contentHash": "09a2d301283e29124cd1005f7085914e",
+      "sourceName": "contracts/MockERC20.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "MockERC20"
+      ]
+    },
+    "F:\\projects_manage\\1111\\telegrambot6-main\\telegrambot6-main\\contracts\\LMSRMath.sol": {
+      "lastModificationDate": 1773001948951,
+      "contentHash": "5add79713d033c449e89a8c1ad314e9c",
+      "sourceName": "contracts/LMSRMath.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./ABDKMath64x64.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "LMSRMath"
+      ]
+    },
+    "F:\\projects_manage\\1111\\telegrambot6-main\\telegrambot6-main\\contracts\\ABDKMath64x64.sol": {
+      "lastModificationDate": 1773001967165,
+      "contentHash": "3e2adbde7da2bce2de02f7d8fd2e9f16",
+      "sourceName": "contracts/ABDKMath64x64.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "ABDKMath64x64"
+      ]
+    }
+  }
+}
